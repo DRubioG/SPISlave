@@ -1,0 +1,9 @@
+name=SPISlave
+version=1.0.0
+author=Soceame
+maintainer=soceame@gmail.com
+sentence=This library creates an slave using external interrupts
+paragraph=This library creates an SPI slave.
+category=Communication
+url=https://github.com/DRubioG/SPISlave
+architectures=esp32
